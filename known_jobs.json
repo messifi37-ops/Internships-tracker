@@ -6,33 +6,33 @@
   },
   "Barclays": {
     "platform": "generic",
-    "hash": "bd88991011fd7a654310d4328e527ee913af95977e54e0f5f0e46c529855dc82",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "ec184334e0d4acc705b3080840ee2d6564c175da458046a691a5f9abcbc2867e",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "CA-CIB": {
     "platform": "generic",
-    "hash": "38bc3c0f74353e8b29c816c2b34a0534a4e6028c340d0fa8c7fc6a4a34125729",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "009281793bfdf642dc5d9f7581c675c3d7cb93e554f76157209033e004546002",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "UBS": {
     "platform": "generic",
     "hash": "ec736be7fe12cbb9846a9e6f563887af38d09580a9c5166070086a47517c0804",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Citi": {
     "platform": "generic",
-    "hash": "d78b7061f4dee90fb46df6e3a97383cdd00d01e11efe23999baed190978534a2",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "7c6634277cf6ca018dd9d3bf79b62a4f508c295d6054e4accc82ecbca6120924",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Deutsche Bank": {
     "platform": "generic",
     "hash": "d27b4927dcfa8924dbc4dc2324076bbb8f12f08c499755944c68aceb363016e1",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Goldman Sachs": {
     "platform": "generic",
     "hash": "5a87afc2c08691827024dc77a5b968c24b244a703181d694ca78f26573d03b50",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Messier & Associés": {
     "platform": "generic",
@@ -42,27 +42,27 @@
   "JP Morgan": {
     "platform": "generic",
     "hash": "5335d7edfd6c773ea0a82a0c32dae8506fec100e0245cb9c0907af03c47f45d6",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Lazard": {
     "platform": "generic",
     "hash": "0e26e32c38b4a76c97d6cbdedc7ecbf414c8ff367a5a56298fe62ad5b13de0f9",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Evercore": {
     "platform": "generic",
     "hash": "a6e626eab16086e0e97986e654092f69279ba29816b5a8046da8bb491233e8a4",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Morgan Stanley": {
     "platform": "generic",
-    "hash": "c1921d1a02e430026a174fee9d28dfb0c6c1a4ae8c6a5436fffb3e49727e01bc",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "3db2214142082369cb711a340dc01cade9b8ec38faab3c650b50f70063815296",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Rothschild & Co": {
     "platform": "generic",
     "hash": "a4232bec36668472c9d012396843b9ba1592d38b0fdffcca8db349d7f3eab067",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "CIBC": {
     "platform": "workday",
@@ -72,52 +72,52 @@
   "Greenhill": {
     "platform": "generic",
     "hash": "b4125ee88e9e8ecfc2f1bc1bba237f490ad10edcf81d5af1ed8cd0280e043834",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "RBC": {
     "platform": "generic",
     "hash": "6f38c05899d6e5a7df230eb59362710ce263761f64b6ebbabe9cc870dcba8417",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Commerzbank": {
     "platform": "generic",
     "hash": "6ce527a3ed8ceda97248bd6a73fb20db1704b46626e26d70e3b40205daf79742",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "ABN AMRO": {
     "platform": "generic",
-    "hash": "d4b206130802c7065bddfb0c270add28f20a5d890dd3d1d7ea514b27f45c4e07",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "e682f9fba33db9b262f0ad9b131df01e43e17fe07dad268ed3c5673b8f5da8d7",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Arma Partners": {
     "platform": "generic",
     "hash": "b7cd1b5049eb3b83fe040c74237d8c43e5f2d15788a72d40e7dd04cb0872d0a4",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Macquarie": {
     "platform": "generic",
-    "hash": "d9c88b38d81efe57f077b572ca32a36d2e3eee97c3f3049d62d02ae4f7a0fbd9",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "hash": "03bf663f40c8aeeba652df14df62dc85c2eae0daca2bd3dc14a754107d2c60ec",
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "ING": {
     "platform": "generic",
     "hash": "f313e2eb1fa7899bf27d80a6a5bb1391722fbe0e9db305c435ec5810962894a9",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Edmond de Rothschild": {
     "platform": "generic",
     "hash": "c5918c32ef9efcca568796aa2708d75d857da99c8281254af8fc6580f029e642",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "EY Advisory": {
     "platform": "generic",
     "hash": "9ae521b584d8d2111d5aa1aeea6bf052395672f0ed287ae0079643636bda56a1",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "GP Bullhound": {
     "platform": "generic",
     "hash": "a5607f307423b97bba55544a840d34d67b7cb03111e0796b21300bd51596a3da",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Bryan Garnier": {
     "platform": "generic",
@@ -127,7 +127,7 @@
   "Oaklins": {
     "platform": "generic",
     "hash": "655891adc5fbe1e3c907b55c16821774a79acbc4fdad6d1d4679345ff855639f",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Santander": {
     "platform": "workday",
@@ -137,7 +137,7 @@
   "Clipperton": {
     "platform": "generic",
     "hash": "5f13689ea820c4c0bc80fa2e96cf7363f0c47717548dd46738b2fc6693e5fd88",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Clairfield": {
     "platform": "generic",
@@ -152,11 +152,11 @@
   "Alantra": {
     "platform": "generic",
     "hash": "86a3bb5e5b5c8b583384e2c62abfc8d1289ebfeef684007bff962fc9210b4d23",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   },
   "Centerview Partners": {
     "platform": "generic",
     "hash": "cf97bc71ad01d3fab289017555b634a10dc000e3f97ec0cc21a95a639e51bc6a",
-    "last_checked": "2026-11-29T23:48:02.762682"
+    "last_checked": "2026-11-30T07:02:23.990220"
   }
 }
